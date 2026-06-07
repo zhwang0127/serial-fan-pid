@@ -1,0 +1,28 @@
+# Keil MDK-ARM 编译产物
+Output/
+*.o
+*.d
+*.crf
+*.lst
+*.axf
+*.htm
+*.lnp
+*.map
+*.sct
+*.dep
+*.build_log.htm
+JLinkLog.txt
+JLink*
+
+# Keil 工程用户配置（保留 .uvprojx）
+*.uvguix.*
+*.uvoptx
+
+# 临时文件
+*.bak
+*.tmp
+*~
+
+# Windows
+Thumbs.db
+Desktop.ini
